@@ -1,0 +1,26 @@
+{
+  "choices": [
+    {
+      "message": {
+        "role": "assistant",
+        "content": "**标题：** 测试数据  \n**描述：** 这是一个示例 JSON 文档  \n\n**问题：** 什么是人工智能？  \n**上下文：** 人工智能是计算机科学的一个分支，致力于创建能够模拟人类智能的系统。\n\n**回答：**  \n人工智能（Artificial Intelligence，简称 AI）是计算机科学的一个分支，旨在开发能够执行通常需要人类智能的任务的技术和系统。这些任务包括学习、推理、问题解决、感知、语言理解等。通过模拟人类的思维和行为方式，人工智能被广泛应用于图像识别、自然语言处理、自动驾驶、推荐系统等领域。"
+      },
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null
+    }
+  ],
+  "object": "chat.completion",
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 127,
+    "total_tokens": 195,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "created": 1768355507,
+  "system_fingerprint": null,
+  "model": "qwen-plus",
+  "id": "chatcmpl-8175d037-cb75-9138-bc88-a169f2316055"
+}
